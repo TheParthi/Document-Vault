@@ -2,6 +2,8 @@ import React, { useState, useEffect } from "react";
 import { getDocuments, deleteDocument, downloadDocument, getUsers, deleteUser } from "../api";
 import { useTranslation } from "../utils/translations";
 
+const REMOVES_USERS = ['ADMIN', 'SYSTEM_ADMINISTRATOR'];
+
 function AdminViewAllDocument() {
  const { t } = useTranslation();
  const [users, setUsers] = useState([]);
@@ -35,7 +37,7 @@ function AdminViewAllDocument() {
     await deleteDocument(id);
     fetchDocuments();
    } catch (err) {
-    setError("Delete failed");
+    setError(err.response?.data?.message || "Delete failed");
    }
   }
  };
@@ -50,7 +52,7 @@ function AdminViewAllDocument() {
    link.click();
    window.URL.revokeObjectURL(url);
   } catch (err) {
-   setError("Download failed");
+   setError(err.response?.data?.message || "Download failed");
   }
  };
 
@@ -65,7 +67,7 @@ function AdminViewAllDocument() {
  };
 
  const handleDeleteUser = async (id) => {
-  if (window.confirm("Are you sure you want to delete this user?")) {
+  if (window.confirm("Delete this user and every document they uploaded?")) {
    try {
     await deleteUser(id);
     fetchUsers();
@@ -143,7 +145,7 @@ function AdminViewAllDocument() {
            <button 
             className="btn btn-sm btn-outline-danger" 
             onClick={() => handleDeleteUser(user.id)}
-            disabled={user.role === 'ADMIN'}
+            disabled={user.role === 'ADMIN' || !REMOVES_USERS.includes(JSON.parse(localStorage.getItem('user') || '{}').role)}
            >
             {user.role === 'ADMIN' ? t('PROTECTED') : t('DELETE')}
            </button>
@@ -193,7 +195,7 @@ function AdminViewAllDocument() {
           <td>{new Date(doc.uploadDate).toLocaleDateString()}</td>
           <td>{formatFileSize(doc.fileSize)}</td>
           <td>
-           <button className="btn btn-sm sigma-btn-secondary me-2" onClick={() => handleDownload(doc)}>{t("DOWNLOAD")}</button>
+           <button className="btn btn-sm sigma-btn-secondary me-2" disabled={doc.canOpen === false} onClick={() => handleDownload(doc)}>{doc.canOpen === false ? "LOCKED" : t("DOWNLOAD")}</button>
            <button className="btn btn-sm btn-outline-danger" onClick={() => handleDelete(doc.id)}>{t("DELETE")}</button>
           </td>
          </tr>

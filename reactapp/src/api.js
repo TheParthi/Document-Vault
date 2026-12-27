@@ -25,7 +25,7 @@ axios.interceptors.response.use(
   (error) => {
     if (error.response?.status === 401) {
       localStorage.removeItem('token');
-      window.location.href = '/login';
+      window.location.href = process.env.REACT_APP_DEMO === 'true' ? '#/login' : '/login';
     }
     return Promise.reject(error);
   }

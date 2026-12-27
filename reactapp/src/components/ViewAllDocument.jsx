@@ -3,6 +3,9 @@ import { useNavigate } from "react-router-dom";
 import { getDocuments, deleteDocument, downloadDocument } from "../api";
 import Pagination from "./Pagination";
 import { useTranslation } from "../utils/translations";
+import DocumentDialog from "../demo/DocumentDialog";
+
+const DEMO = process.env.REACT_APP_DEMO === "true";
 
 function ViewAllDocument() {
  const { t } = useTranslation();
@@ -14,13 +17,16 @@ function ViewAllDocument() {
  const [selectedCategory, setSelectedCategory] = useState("All");
  const [currentPage, setCurrentPage] = useState(1);
  const [itemsPerPage] = useState(9);
+ const [opened, setOpened] = useState(null);
  const navigate = useNavigate();
 
  const categories = ["All", "Personal", "Business", "Legal", "Financial", "Medical", "Education", "Other"];
 
  useEffect(() => {
   fetchDocuments();
- }, []);
+  window.addEventListener("vault-changed", fetchDocuments);
+  return () => window.removeEventListener("vault-changed", fetchDocuments);
+ }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
  useEffect(() => {
   filterDocuments();
@@ -69,7 +75,7 @@ function ViewAllDocument() {
    link.click();
    link.remove();
   } catch (err) {
-   setError("Download failed");
+   setError(err.response?.data?.message || "Download failed");
   }
  };
 
@@ -79,7 +85,7 @@ function ViewAllDocument() {
     await deleteDocument(id);
     fetchDocuments();
    } catch (err) {
-    setError("Delete failed");
+    setError(err.response?.data?.message || "Delete failed");
    }
   }
  };
@@ -223,19 +229,26 @@ function ViewAllDocument() {
           </div>
           
           <div className="d-flex gap-2">
-           <button
+           {DEMO && <button
+            className="btn btn-professional-secondary flex-fill"
+            aria-label={`Open ${doc.title}`}
+            onClick={() => setOpened(doc.id)}
+           >
+            {doc.canOpen ? "OPEN" : "DETAILS"}
+           </button>}
+           {(!DEMO || doc.canOpen) && <button
             className="btn btn-professional-secondary flex-fill"
             onClick={() => handleDownload(doc.id, doc.fileName)}
            >
             {t("🚀 EXTRACT")}
-           </button>
-           <button
+           </button>}
+           {(!DEMO || doc.canChange) && <button
             className="btn btn-outline-danger"
             aria-label={`Delete ${doc.title}`}
             onClick={() => handleDelete(doc.id)}
            >
             <i className="fas fa-trash" aria-hidden="true"></i>
-           </button>
+           </button>}
           </div>
          </div>
         </div>
@@ -266,6 +279,8 @@ function ViewAllDocument() {
       </button>
      </div>
     )}
+
+    {opened && <DocumentDialog id={opened} onClose={() => setOpened(null)} />}
 
     {/* Action Buttons */}
     <div className="d-flex justify-content-between align-items-center mt-4 pt-4 border-top" style={{ borderColor: "var(--border-color)" }}>

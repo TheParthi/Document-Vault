@@ -44,7 +44,7 @@ export const getMenuItems = (userRole, t) => {
    case "VIEWER":
    case "GUEST_USER":
     return [
-     { path: "/viewer", label: t("DOCUMENT VIEW"), icon: "fa-eye" },
+     { path: ROLES[userRole].path, label: t("DOCUMENT VIEW"), icon: "fa-eye" },
      { path: "/download", label: t("DOWNLOAD"), icon: "fa-download" }
     ];
    case "DOCUMENT_ADMINISTRATOR":
@@ -95,7 +95,8 @@ function Sidebar() {
   <div>
    <div className="p-4 border-bottom" style={{ borderColor: "var(--border-color)" }}>
     <span className="vault-logo" aria-hidden="true" />
-    <div className="mt-3 fw-bold">{ROLES[role]?.name || role}</div>
+    <div className="mt-3 fw-bold text-break">{user.firstName} {user.lastName}</div>
+    <div className="small">{ROLES[role]?.name || role}</div>
     <div className="text-professional-muted small text-break">{user.email}</div>
    </div>
    <nav className="p-3" aria-label="Main">

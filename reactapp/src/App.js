@@ -112,13 +112,13 @@ function App() {
        </div>}
       </AuthRoute>
      } />
-     {!DEMO && <Route path="/register" element={
+     <Route path="/register" element={
       <AuthRoute>
-       <div className="auth-container">
+       {DEMO ? <DemoLogin /> : <div className="auth-container">
         <Register />
-       </div>
+       </div>}
       </AuthRoute>
-     } />}
+     } />
      {!DEMO && <Route path="/admin/login" element={
       <AuthRoute>
        <div className="auth-container">

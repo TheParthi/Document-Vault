@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { login } from "../api";
+import { enterAccount } from "../demo/DemoLogin";
 import { ROLES } from "../utils/roles";
 
 function RoleQuickAccess() {
@@ -24,10 +24,7 @@ function RoleQuickAccess() {
   const switchTo = async (key) => {
     setError("");
     try {
-      const { email, password, path } = ROLES[key];
-      const response = await login({ email, password });
-      localStorage.setItem("token", response.data.token);
-      localStorage.setItem("user", JSON.stringify(response.data));
+      const path = await enterAccount(ROLES[key]);
       setIsOpen(false);
       navigate(path);
     } catch (err) {
@@ -43,6 +40,7 @@ function RoleQuickAccess() {
       {isOpen && (
         <div className="position-absolute top-100 end-0 mt-2 professional-card p-2" style={{ width: "260px", maxHeight: "70vh", overflowY: "auto", zIndex: 1050 }}>
           {error && <div role="alert" className="alert-professional-danger mb-2">{error}</div>}
+          <p className="text-professional-muted small px-2 mb-1">Switch to a sample account</p>
           {Object.entries(ROLES).map(([key, r]) => (
             <button key={key} type="button" className="vault-nav-link w-100 border-0 bg-transparent" onClick={() => switchTo(key)}>
               <i className={`fas ${r.icon}`} aria-hidden="true"></i>{r.name}

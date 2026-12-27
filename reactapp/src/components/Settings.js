@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { useTranslation } from '../utils/translations';
 import { useTheme } from '../context/ThemeContext';
+import AccountSettings from '../demo/AccountSettings';
 
 const Choice = ({ on, onClick, icon, children }) => (
   <button type="button" aria-pressed={on} onClick={onClick} className={`btn ${on ? 'btn-professional-primary' : 'btn-professional-secondary'}`}>
@@ -35,6 +36,7 @@ function Settings() {
           <Choice on={language === 'ta'} onClick={() => changeLanguage('ta')} icon="fa-language">{t('Tamil')}</Choice>
         </div>
       </section>
+      {process.env.REACT_APP_DEMO === 'true' && <AccountSettings />}
     </div>
   );
 }

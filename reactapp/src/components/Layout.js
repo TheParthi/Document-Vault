@@ -2,6 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useLocation, useNavigate } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import RoleQuickAccess from "./RoleQuickAccess";
+import { signOut } from "../demo/vault";
 
 const Layout = ({ children }) => {
  const [menuOpen, setMenuOpen] = useState(false);
@@ -18,7 +19,8 @@ const Layout = ({ children }) => {
   return () => window.removeEventListener("keydown", close);
  }, []);
 
- const logout = () => {
+ const logout = async () => {
+  if (process.env.REACT_APP_DEMO === "true") await signOut().catch(() => {});
   localStorage.removeItem("token");
   localStorage.removeItem("user");
   navigate("/login");
