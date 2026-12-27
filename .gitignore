@@ -1,0 +1,9 @@
+node_modules/
+build/
+target/
+uploads/
+data/
+.env
+.env.*
+*.log
+*.pid

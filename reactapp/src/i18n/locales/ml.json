@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "ഹോം",
+    "dashboard": "ഡാഷ്ബോർഡ്",
+    "documents": "രേഖകൾ",
+    "upload": "അപ്ലോഡ്",
+    "analytics": "വിശകലനം",
+    "settings": "ക്രമീകരണങ്ങൾ",
+    "profile": "പ്രൊഫൈൽ",
+    "logout": "ലോഗൗട്ട്",
+    "users": "ഉപയോക്താക്കൾ"
+  },
+  "auth": {
+    "login": "ലോഗിൻ",
+    "register": "രജിസ്റ്റർ",
+    "email": "ഇമെയിൽ",
+    "password": "പാസ്വേഡ്",
+    "firstName": "ആദ്യ പേര്",
+    "lastName": "അവസാന പേര്",
+    "phone": "ഫോൺ",
+    "address": "വിലാസം",
+    "adminLogin": "അഡ്മിൻ ലോഗിൻ",
+    "forgotPassword": "പാസ്വേഡ് മറന്നോ?",
+    "dontHaveAccount": "അക്കൗണ്ട് ഇല്ലേ?",
+    "alreadyHaveAccount": "ഇതിനകം അക്കൗണ്ട് ഉണ്ടോ?"
+  },
+  "dashboard": {
+    "welcome": "തിരികെ സ്വാഗതം",
+    "totalDocuments": "മൊത്തം രേഖകൾ",
+    "storageUsed": "ഉപയോഗിച്ച സ്റ്റോറേജ്",
+    "recentUploads": "സമീപകാല അപ്ലോഡുകൾ",
+    "categories": "വിഭാഗങ്ങൾ"
+  },
+  "documents": {
+    "myDocuments": "എന്റെ രേഖകൾ",
+    "allDocuments": "എല്ലാ രേഖകളും",
+    "fileName": "ഫയൽ പേര്",
+    "fileSize": "ഫയൽ വലുപ്പം",
+    "uploadDate": "അപ്ലോഡ് തീയതി",
+    "category": "വിഭാഗം",
+    "actions": "പ്രവർത്തനങ്ങൾ",
+    "view": "കാണുക",
+    "download": "ഡൗൺലോഡ്",
+    "delete": "ഇല്ലാതാക്കുക",
+    "requestDelete": "ഇല്ലാതാക്കൽ അഭ്യർത്ഥന"
+  },
+  "upload": {
+    "uploadDocument": "രേഖ അപ്ലോഡ് ചെയ്യുക",
+    "selectFile": "ഫയൽ തിരഞ്ഞെടുക്കുക",
+    "dragDrop": "ഫയലുകൾ ഇവിടെ വലിച്ചിട്ടു വിടുക",
+    "description": "വിവരണം",
+    "category": "വിഭാഗം"
+  },
+  "settings": {
+    "general": "പൊതുവായ",
+    "theme": "തീം",
+    "language": "ഭാഷ",
+    "background": "പശ്ചാത്തലം",
+    "lightMode": "ലൈറ്റ് മോഡ്",
+    "darkMode": "ഡാർക്ക് മോഡ്"
+  },
+  "common": {
+    "save": "സേവ് ചെയ്യുക",
+    "cancel": "റദ്ദാക്കുക",
+    "submit": "സമർപ്പിക്കുക",
+    "loading": "ലോഡ് ചെയ്യുന്നു...",
+    "search": "തിരയുക",
+    "filter": "ഫിൽട്ടർ",
+    "sort": "ക്രമീകരിക്കുക"
+  }
+}

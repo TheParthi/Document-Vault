@@ -1,0 +1,78 @@
+{
+  "nav": {
+    "home": "முகப்பு",
+    "dashboard": "டாஷ்போர்டு",
+    "documents": "ஆவணங்கள்",
+    "upload": "பதிவேற்றம்",
+    "analytics": "பகுப்பாய்வு",
+    "settings": "அமைப்புகள்",
+    "profile": "சுயவிவரம்",
+    "logout": "வெளியேறு",
+    "users": "பயனர்கள்"
+  },
+  "auth": {
+    "login": "உள்நுழைவு",
+    "register": "பதிவு",
+    "email": "மின்னஞ்சல்",
+    "password": "கடவுச்சொல்",
+    "firstName": "முதல் பெயர்",
+    "lastName": "கடைசி பெயர்",
+    "phone": "தொலைபேசி",
+    "address": "முகவரி",
+    "adminLogin": "நிர்வாக உள்நுழைவு",
+    "forgotPassword": "கடவுச்சொல் மறந்துவிட்டதா?",
+    "dontHaveAccount": "கணக்கு இல்லையா?",
+    "alreadyHaveAccount": "ஏற்கனவே கணக்கு உள்ளதா?"
+  },
+  "dashboard": {
+    "welcome": "மீண்டும் வரவேற்கிறோம்",
+    "totalDocuments": "மொத்த ஆவணங்கள்",
+    "storageUsed": "பயன்படுத்தப்பட்ட சேமிப்பு",
+    "recentUploads": "சமீபத்திய பதிவேற்றங்கள்",
+    "categories": "வகைகள்"
+  },
+  "documents": {
+    "myDocuments": "என் ஆவணங்கள்",
+    "allDocuments": "அனைத்து ஆவணங்கள்",
+    "fileName": "கோப்பு பெயர்",
+    "fileSize": "கோப்பு அளவு",
+    "uploadDate": "பதிவேற்ற தேதி",
+    "category": "வகை",
+    "actions": "செயல்கள்",
+    "view": "பார்க்க",
+    "download": "பதிவிறக்க",
+    "delete": "நீக்க",
+    "requestDelete": "நீக்க கோரிக்கை"
+  },
+  "upload": {
+    "uploadDocument": "ஆவணம் பதிவேற்றம்",
+    "selectFile": "கோப்பு தேர்ந்தெடுக்க",
+    "dragDrop": "கோப்புகளை இங்கே இழுத்து விடவும்",
+    "description": "விளக்கம்",
+    "category": "வகை"
+  },
+  "settings": {
+    "general": "பொது",
+    "theme": "தீம்",
+    "language": "மொழி",
+    "background": "பின்னணி",
+    "lightMode": "ஒளி பயன்முறை",
+    "darkMode": "இருள் பயன்முறை"
+  },
+  "common": {
+    "save": "சேமி",
+    "cancel": "ரத்து",
+    "submit": "சமர்ப்பி",
+    "loading": "ஏற்றுகிறது...",
+    "search": "தேடு",
+    "filter": "வடிகட்டி",
+    "sort": "வரிசைப்படுத்து"
+  },
+  "pages": {
+    "analytics": "பகுப்பாய்வு",
+    "arsenal": "ஆயுதக் கிடங்கு", 
+    "extract": "பிரித்தெடுக்கவும்",
+    "vaultAdmin": "பெட்டக நிர்வாகம்",
+    "eliminate": "அகற்றவும்"
+  }
+}

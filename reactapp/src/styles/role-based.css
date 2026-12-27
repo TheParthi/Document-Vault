@@ -1,0 +1,224 @@
+/* Role-based Login Styles */
+.role-card {
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.role-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--sigma-gold);
+  box-shadow: 0 10px 25px rgba(212, 175, 55, 0.2);
+}
+
+.role-card:hover i {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+/* Dashboard Styles */
+.admin-menu-item {
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.admin-menu-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(212, 175, 55, 0.15);
+  border-left: 4px solid var(--sigma-gold);
+}
+
+.admin-menu-item:hover i {
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+/* Security Dashboard Specific */
+.security-alert-high {
+  border-left: 4px solid #dc3545;
+  background: rgba(220, 53, 69, 0.1);
+}
+
+.security-alert-medium {
+  border-left: 4px solid #ffc107;
+  background: rgba(255, 193, 7, 0.1);
+}
+
+.security-alert-low {
+  border-left: 4px solid #17a2b8;
+  background: rgba(23, 162, 184, 0.1);
+}
+
+/* Compliance Dashboard */
+.compliance-status-compliant {
+  color: #28a745;
+}
+
+.compliance-status-review {
+  color: #ffc107;
+}
+
+.compliance-status-violation {
+  color: #dc3545;
+}
+
+/* Vault Owner Dashboard */
+.vault-status-active {
+  color: #28a745;
+}
+
+.vault-status-maintenance {
+  color: #ffc107;
+}
+
+.vault-status-inactive {
+  color: #6c757d;
+}
+
+/* Collaborator Dashboard */
+.project-card {
+  transition: all 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Viewer Dashboard */
+.document-row {
+  transition: all 0.2s ease;
+}
+
+.document-row:hover {
+  background: rgba(212, 175, 55, 0.1);
+}
+
+/* Role Badge Styles */
+.role-badge {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.role-badge-system-admin {
+  background: linear-gradient(45deg, #dc3545, #c82333);
+  color: white;
+}
+
+.role-badge-vault-owner {
+  background: linear-gradient(45deg, #28a745, #218838);
+  color: white;
+}
+
+.role-badge-security-manager {
+  background: linear-gradient(45deg, #fd7e14, #e55a00);
+  color: white;
+}
+
+.role-badge-compliance {
+  background: linear-gradient(45deg, #6f42c1, #5a2d91);
+  color: white;
+}
+
+.role-badge-collaborator {
+  background: linear-gradient(45deg, #17a2b8, #138496);
+  color: white;
+}
+
+.role-badge-viewer {
+  background: linear-gradient(45deg, #6c757d, #545b62);
+  color: white;
+}
+
+/* Animation for floating elements */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+/* Dashboard card improvements */
+.sigma-card {
+  transition: all 0.3s ease;
+  border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.sigma-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.15);
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+/* Stats card alignment */
+.stats-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 120px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .role-card {
+    margin-bottom: 1rem;
+  }
+  
+  .admin-menu-item {
+    margin-bottom: 0.5rem;
+  }
+  
+  .dashboard-stats {
+    flex-direction: column;
+  }
+  
+  .sigma-card {
+    margin-bottom: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .sigma-card {
+    padding: 1rem !important;
+  }
+  
+  .sigma-card i {
+    font-size: 1.5rem !important;
+  }
+  
+  .sigma-card h4, .sigma-card h6 {
+    font-size: 1.2rem !important;
+  }
+}
+
+/* Theme compatibility */
+.theme-dark .role-card,
+.theme-dark .admin-menu-item,
+.theme-dark .sigma-card {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(212, 175, 55, 0.3);
+  color: #ffffff;
+}
+
+.theme-light .role-card,
+.theme-light .admin-menu-item,
+.theme-light .sigma-card {
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(212, 175, 55, 0.5);
+  color: #333333;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.theme-light .text-white-50 {
+  color: #666666 !important;
+}
+
+.theme-light .sigma-text-gold {
+  color: #b8860b !important;
+}

@@ -1,0 +1,279 @@
+/* Golden Theme for Sigma Vault */
+:root {
+  --golden-primary: #d4af37;
+  --golden-secondary: #b8941f;
+  --golden-accent: #f4e4bc;
+  --golden-dark: #8b7355;
+  --golden-light: #faf6e8;
+  --golden-bg-primary: #1a1611;
+  --golden-bg-secondary: #2d2419;
+  --golden-bg-card: #3d3426;
+  --golden-text-primary: #faf6e8;
+  --golden-text-secondary: #d4c5a0;
+  --golden-text-muted: #a69775;
+  --golden-border: #5c4f3a;
+  --golden-shadow: rgba(212, 175, 55, 0.2);
+}
+
+/* Apply Golden Theme */
+.theme-golden {
+  --bg-primary: var(--golden-bg-primary);
+  --bg-secondary: var(--golden-bg-secondary);
+  --bg-card: var(--golden-bg-card);
+  --text-primary: var(--golden-text-primary);
+  --text-secondary: var(--golden-text-secondary);
+  --text-muted: var(--golden-text-muted);
+  --accent-gold: var(--golden-primary);
+  --border-color: var(--golden-border);
+  --shadow-color: var(--golden-shadow);
+  --hover-bg: var(--golden-bg-card);
+}
+
+/* Golden Body */
+body.theme-golden {
+  background: linear-gradient(135deg, var(--golden-bg-primary) 0%, var(--golden-bg-secondary) 100%);
+  color: var(--golden-text-primary);
+}
+
+/* Golden Cards */
+.theme-golden .sigma-card {
+  background: linear-gradient(145deg, var(--golden-bg-card), var(--golden-bg-secondary));
+  border: 2px solid var(--golden-border);
+  box-shadow: 0 8px 32px var(--golden-shadow);
+}
+
+.theme-golden .sigma-card:hover {
+  border-color: var(--golden-primary);
+  box-shadow: 0 12px 40px rgba(212, 175, 55, 0.3);
+}
+
+/* Golden Buttons */
+.theme-golden .sigma-btn-primary {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+  border: none;
+  color: var(--golden-bg-primary);
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+}
+
+.theme-golden .sigma-btn-primary:hover {
+  background: linear-gradient(45deg, var(--golden-secondary), var(--golden-primary));
+  box-shadow: 0 6px 20px rgba(212, 175, 55, 0.6);
+  transform: translateY(-2px);
+}
+
+.theme-golden .sigma-btn-secondary {
+  background: rgba(212, 175, 55, 0.1);
+  border: 2px solid var(--golden-primary);
+  color: var(--golden-primary);
+}
+
+.theme-golden .sigma-btn-secondary:hover {
+  background: var(--golden-primary);
+  color: var(--golden-bg-primary);
+}
+
+/* Golden Inputs */
+.theme-golden .sigma-input {
+  background: rgba(212, 175, 55, 0.05);
+  border: 2px solid var(--golden-border);
+  color: var(--golden-text-primary);
+}
+
+.theme-golden .sigma-input:focus {
+  border-color: var(--golden-primary);
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+  background: rgba(212, 175, 55, 0.1);
+}
+
+/* Golden Navigation */
+.theme-golden .sigma-navbar {
+  background: linear-gradient(90deg, var(--golden-bg-primary), var(--golden-bg-secondary));
+  border-bottom: 3px solid var(--golden-primary);
+  backdrop-filter: blur(10px);
+}
+
+.theme-golden .sigma-sidebar {
+  background: linear-gradient(180deg, var(--golden-bg-secondary), var(--golden-bg-primary));
+  border-right: 2px solid var(--golden-border);
+}
+
+.theme-golden .sigma-sidebar-item {
+  color: var(--golden-text-secondary);
+  border: 1px solid transparent;
+}
+
+.theme-golden .sigma-sidebar-item:hover,
+.theme-golden .sigma-sidebar-item.active {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+  color: var(--golden-bg-primary);
+  border-color: var(--golden-primary);
+}
+
+/* Golden Tables */
+.theme-golden .sigma-table {
+  background: var(--golden-bg-card);
+  border: 2px solid var(--golden-border);
+}
+
+.theme-golden .sigma-table th {
+  background: var(--golden-bg-secondary);
+  color: var(--golden-primary);
+  border-bottom: 2px solid var(--golden-primary);
+}
+
+.theme-golden .sigma-table td {
+  background: var(--golden-bg-card);
+  color: var(--golden-text-primary);
+  border-bottom: 1px solid var(--golden-border);
+}
+
+.theme-golden .sigma-table tbody tr:hover {
+  background: rgba(212, 175, 55, 0.1);
+}
+
+/* Golden Text Colors */
+.theme-golden .sigma-text-gold {
+  color: var(--golden-primary);
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+
+.theme-golden .sigma-text-muted {
+  color: var(--golden-text-muted);
+}
+
+/* Golden Alerts */
+.theme-golden .sigma-alert-success {
+  background: linear-gradient(45deg, #2d5016, #4a7c59);
+  border: 1px solid #5cb85c;
+  color: var(--golden-text-primary);
+}
+
+.theme-golden .sigma-alert-danger {
+  background: linear-gradient(45deg, #721c24, #a94442);
+  border: 1px solid #d9534f;
+  color: var(--golden-text-primary);
+}
+
+/* Golden Footer */
+.theme-golden .sigma-footer {
+  background: var(--golden-bg-secondary);
+  border-top: 2px solid var(--golden-primary);
+  color: var(--golden-text-muted);
+}
+
+/* Golden Pagination */
+.theme-golden .sigma-page-link {
+  background: var(--golden-bg-card);
+  border-color: var(--golden-border);
+  color: var(--golden-text-primary);
+}
+
+.theme-golden .sigma-page-link:hover {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+  color: var(--golden-bg-primary);
+}
+
+.theme-golden .sigma-page-link.active {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+  color: var(--golden-bg-primary);
+}
+
+/* Golden Scrollbar */
+.theme-golden ::-webkit-scrollbar-track {
+  background: var(--golden-bg-secondary);
+}
+
+.theme-golden ::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+  border: 1px solid var(--golden-bg-primary);
+}
+
+/* Golden Animations */
+@keyframes goldenGlow {
+  0%, 100% { box-shadow: 0 0 20px rgba(212, 175, 55, 0.3); }
+  50% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.6); }
+}
+
+.theme-golden .golden-glow {
+  animation: goldenGlow 2s ease-in-out infinite;
+}
+
+/* Golden Form Elements */
+.theme-golden .form-check-input:checked {
+  background-color: var(--golden-primary);
+  border-color: var(--golden-primary);
+}
+
+.theme-golden .form-select {
+  background: var(--golden-bg-card);
+  border: 2px solid var(--golden-border);
+  color: var(--golden-text-primary);
+}
+
+.theme-golden .form-select:focus {
+  border-color: var(--golden-primary);
+  box-shadow: 0 0 0 0.2rem rgba(212, 175, 55, 0.25);
+}
+
+/* Golden Progress Bars */
+.theme-golden .progress {
+  background-color: var(--golden-bg-secondary);
+}
+
+.theme-golden .progress-bar {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+}
+
+/* Golden Badges */
+.theme-golden .badge {
+  background: linear-gradient(45deg, var(--golden-primary), var(--golden-secondary));
+  color: var(--golden-bg-primary);
+}
+
+/* Golden Dropdowns */
+.theme-golden .dropdown-menu {
+  background: var(--golden-bg-card);
+  border: 2px solid var(--golden-border);
+}
+
+.theme-golden .dropdown-item {
+  color: var(--golden-text-primary);
+}
+
+.theme-golden .dropdown-item:hover {
+  background: rgba(212, 175, 55, 0.1);
+  color: var(--golden-primary);
+}
+
+/* Golden Modals */
+.theme-golden .modal-content {
+  background: var(--golden-bg-card);
+  border: 2px solid var(--golden-border);
+}
+
+.theme-golden .modal-header {
+  border-bottom: 1px solid var(--golden-border);
+}
+
+.theme-golden .modal-footer {
+  border-top: 1px solid var(--golden-border);
+}
+
+/* Golden Tooltips */
+.theme-golden .tooltip-inner {
+  background: var(--golden-bg-primary);
+  color: var(--golden-primary);
+  border: 1px solid var(--golden-primary);
+}
+
+/* Responsive Golden Theme */
+@media (max-width: 768px) {
+  .theme-golden .sigma-card {
+    margin: 0.5rem;
+    padding: 1rem;
+  }
+  
+  .theme-golden .sigma-navbar {
+    padding: 0.5rem 1rem;
+  }
+}

@@ -1,0 +1,169 @@
+/* Modern Light Theme - Clean Blue/Gray Palette */
+:root {
+  --light-primary: #ffffff;
+  --light-secondary: #f1f5f9;
+  --light-accent: #2563eb;
+  --light-accent-hover: #1d4ed8;
+  --light-success: #059669;
+  --light-warning: #d97706;
+  --light-danger: #dc2626;
+  --light-text-primary: #0f172a;
+  --light-text-secondary: #334155;
+  --light-text-muted: #64748b;
+  --light-border: #cbd5e1;
+  --light-shadow: rgba(15, 23, 42, 0.1);
+}
+
+/* Light Theme Application */
+.theme-light {
+  --bg-primary: var(--light-primary);
+  --bg-secondary: var(--light-secondary);
+  --bg-card: var(--light-primary);
+  --text-primary: var(--light-text-primary);
+  --text-secondary: var(--light-text-secondary);
+  --text-muted: var(--light-text-muted);
+  --accent-gold: var(--light-accent);
+  --border-color: var(--light-border);
+  --shadow-color: var(--light-shadow);
+  --hover-bg: #f8fafc;
+}
+
+body.theme-light {
+  background: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+  color: var(--light-text-primary);
+}
+
+/* Light Navigation - Compact */
+.theme-light .sigma-navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--light-border);
+  box-shadow: 0 2px 10px rgba(15, 23, 42, 0.08);
+  padding: 0.75rem 1rem !important;
+}
+
+.theme-light .sigma-sidebar {
+  background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+  border-right: 1px solid var(--light-border);
+  box-shadow: 2px 0 10px rgba(15, 23, 42, 0.05);
+}
+
+.theme-light .sigma-sidebar-item {
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--light-text-secondary);
+  border-radius: 8px;
+  margin: 2px 6px;
+  padding: 10px 12px !important;
+}
+
+.theme-light .sigma-sidebar-item:hover {
+  background: rgba(37, 99, 235, 0.08);
+  border-color: var(--light-accent);
+  color: var(--light-accent);
+}
+
+.theme-light .sigma-sidebar-item.active {
+  background: var(--light-accent);
+  color: white;
+}
+
+/* Light Cards - Compact */
+.theme-light .sigma-card {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--light-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+  padding: 1.25rem !important;
+}
+
+.theme-light .sigma-card:hover {
+  border-color: var(--light-accent);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.12);
+}
+
+/* Light Buttons */
+.theme-light .sigma-btn-primary {
+  background: var(--light-accent);
+  border: none;
+  color: white;
+  border-radius: 8px;
+  font-weight: 600;
+}
+
+.theme-light .sigma-btn-primary:hover {
+  background: var(--light-accent-hover);
+}
+
+.theme-light .sigma-btn-secondary {
+  background: rgba(37, 99, 235, 0.08);
+  border: 1px solid var(--light-accent);
+  color: var(--light-accent);
+  border-radius: 8px;
+}
+
+.theme-light .sigma-btn-secondary:hover {
+  background: var(--light-accent);
+  color: white;
+}
+
+/* Light Inputs */
+.theme-light .sigma-input {
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--light-border);
+  color: var(--light-text-primary);
+  border-radius: 8px;
+}
+
+.theme-light .sigma-input:focus {
+  border-color: var(--light-accent);
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.1);
+}
+
+/* Light Text */
+.theme-light .sigma-text-gold {
+  color: var(--light-accent);
+  font-weight: 600;
+}
+
+.theme-light .sigma-text-muted {
+  color: var(--light-text-muted);
+}
+
+.theme-light .sigma-logo {
+  color: var(--light-accent);
+}
+
+/* Light Tables */
+.theme-light .sigma-table {
+  background: white;
+  border: 1px solid var(--light-border);
+}
+
+.theme-light .sigma-table th {
+  background: var(--light-secondary);
+  color: var(--light-text-primary);
+  border-bottom: 1px solid var(--light-border);
+}
+
+.theme-light .sigma-table td {
+  color: var(--light-text-primary);
+  border-bottom: 1px solid var(--light-border);
+}
+
+/* Light Footer - Compact */
+.theme-light .sigma-footer {
+  background: rgba(255, 255, 255, 0.95);
+  border-top: 1px solid var(--light-border);
+  color: var(--light-text-muted);
+  padding: 0.5rem 0 !important;
+}
+
+/* Override text colors for light theme */
+.theme-light .text-white {
+  color: var(--light-text-primary) !important;
+}
+
+.theme-light .text-white-50 {
+  color: var(--light-text-muted) !important;
+}

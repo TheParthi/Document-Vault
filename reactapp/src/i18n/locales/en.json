@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "documents": "Documents",
+    "upload": "Upload",
+    "analytics": "Analytics",
+    "settings": "Settings",
+    "profile": "Profile",
+    "logout": "Logout",
+    "users": "Users"
+  },
+  "auth": {
+    "login": "Login",
+    "register": "Register",
+    "email": "Email",
+    "password": "Password",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "phone": "Phone",
+    "address": "Address",
+    "adminLogin": "Admin Login",
+    "forgotPassword": "Forgot Password?",
+    "dontHaveAccount": "Don't have an account?",
+    "alreadyHaveAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "totalDocuments": "Total Documents",
+    "storageUsed": "Storage Used",
+    "recentUploads": "Recent Uploads",
+    "categories": "Categories"
+  },
+  "documents": {
+    "myDocuments": "My Documents",
+    "allDocuments": "All Documents",
+    "fileName": "File Name",
+    "fileSize": "File Size",
+    "uploadDate": "Upload Date",
+    "category": "Category",
+    "actions": "Actions",
+    "view": "View",
+    "download": "Download",
+    "delete": "Delete",
+    "requestDelete": "Request Delete"
+  },
+  "upload": {
+    "uploadDocument": "Upload Document",
+    "selectFile": "Select File",
+    "dragDrop": "Drag and drop files here",
+    "description": "Description",
+    "category": "Category"
+  },
+  "settings": {
+    "general": "General",
+    "theme": "Theme",
+    "language": "Language",
+    "background": "Background",
+    "lightMode": "Light Mode",
+    "darkMode": "Dark Mode"
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort"
+  }
+}

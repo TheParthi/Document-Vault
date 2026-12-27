@@ -1,0 +1,221 @@
+/* Theme Overrides - Ensure proper color application */
+
+/* Global theme application */
+body.theme-light,
+body.theme-dark {
+  background-color: var(--bg-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Card components */
+.professional-card,
+.sigma-card {
+  background: var(--bg-card) !important;
+  border-color: var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+/* Button overrides */
+.btn-professional-primary {
+  background: var(--gradient-primary) !important;
+  border: none !important;
+  color: white !important;
+}
+
+.btn-professional-secondary {
+  background: var(--bg-card) !important;
+  border: 2px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.btn-professional-secondary:hover {
+  border-color: var(--accent-primary) !important;
+  color: var(--accent-primary) !important;
+  background: var(--bg-elevated) !important;
+}
+
+/* Input overrides */
+.input-professional,
+.form-control {
+  background: var(--bg-card) !important;
+  border: 2px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.input-professional:focus,
+.form-control:focus {
+  background: var(--bg-elevated) !important;
+  border-color: var(--accent-primary) !important;
+  color: var(--text-primary) !important;
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1) !important;
+}
+
+/* Text color overrides */
+.text-professional-primary {
+  color: var(--text-primary) !important;
+}
+
+.text-professional-secondary {
+  color: var(--text-secondary) !important;
+}
+
+.text-professional-muted {
+  color: var(--text-muted) !important;
+}
+
+.text-professional-accent {
+  color: var(--accent-primary) !important;
+}
+
+.text-professional-gold {
+  color: var(--accent-gold) !important;
+}
+
+/* Table overrides */
+.table {
+  color: var(--text-primary) !important;
+}
+
+.table th {
+  background: var(--bg-secondary) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.table td {
+  background: var(--bg-card) !important;
+  color: var(--text-primary) !important;
+  border-color: var(--border-color) !important;
+}
+
+.table-hover tbody tr:hover {
+  background: var(--bg-elevated) !important;
+}
+
+/* Alert overrides */
+.alert-professional-danger {
+  background: linear-gradient(135deg, var(--accent-danger), #dc2626) !important;
+  border: none !important;
+  color: white !important;
+}
+
+.alert-professional-success {
+  background: linear-gradient(135deg, var(--accent-success), #059669) !important;
+  border: none !important;
+  color: white !important;
+}
+
+/* Badge overrides */
+.badge {
+  background: var(--accent-primary) !important;
+  color: white !important;
+}
+
+.bg-success {
+  background: var(--accent-success) !important;
+}
+
+.bg-danger {
+  background: var(--accent-danger) !important;
+}
+
+.bg-warning {
+  background: var(--accent-warning) !important;
+}
+
+/* Sidebar overrides */
+.sigma-sidebar {
+  background: var(--bg-secondary) !important;
+  border-right: 1px solid var(--border-color) !important;
+}
+
+.sigma-sidebar-item {
+  background: transparent !important;
+  color: var(--text-primary) !important;
+  border: 1px solid transparent !important;
+}
+
+.sigma-sidebar-item:hover,
+.sigma-sidebar-item.active {
+  background: var(--accent-primary) !important;
+  color: white !important;
+}
+
+/* Navbar overrides */
+.sigma-navbar {
+  background: var(--bg-secondary) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+/* Role card specific overrides */
+.role-card {
+  background: var(--gradient-card) !important;
+  border: 2px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.role-card:hover {
+  border-color: var(--accent-primary) !important;
+}
+
+.role-card .role-title {
+  color: var(--text-primary) !important;
+}
+
+.role-card .role-email {
+  color: var(--text-muted) !important;
+}
+
+/* Auth container overrides */
+.auth-container-professional {
+  background: var(--bg-primary) !important;
+}
+
+/* Light theme specific overrides */
+.theme-light .auth-container-professional {
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 50%, #cbd5e1 100%) !important;
+}
+
+.theme-light .professional-card {
+  box-shadow: var(--shadow-lg) !important;
+}
+
+.theme-light .role-card {
+  box-shadow: var(--shadow-md) !important;
+}
+
+/* Dark theme specific overrides */
+.theme-dark .auth-container-professional {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%) !important;
+}
+
+.theme-dark .professional-card {
+  box-shadow: var(--shadow-xl) !important;
+}
+
+.theme-dark .role-card {
+  box-shadow: var(--shadow-lg) !important;
+}
+
+/* Ensure proper contrast for all text elements */
+.theme-light h1, .theme-light h2, .theme-light h3, .theme-light h4, .theme-light h5, .theme-light h6 {
+  color: var(--text-primary) !important;
+}
+
+.theme-dark h1, .theme-dark h2, .theme-dark h3, .theme-dark h4, .theme-dark h5, .theme-dark h6 {
+  color: var(--text-primary) !important;
+}
+
+/* Spinner override */
+.spinner-professional {
+  border-color: rgba(212, 175, 55, 0.3) !important;
+  border-top-color: var(--accent-primary) !important;
+}
+
+/* Code elements */
+code {
+  background: var(--bg-elevated) !important;
+  color: var(--text-primary) !important;
+  padding: 2px 4px !important;
+  border-radius: 4px !important;
+}

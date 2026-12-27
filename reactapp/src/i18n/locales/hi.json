@@ -1,0 +1,71 @@
+{
+  "nav": {
+    "home": "होम",
+    "dashboard": "डैशबोर्ड",
+    "documents": "दस्तावेज़",
+    "upload": "अपलोड",
+    "analytics": "विश्लेषण",
+    "settings": "सेटिंग्स",
+    "profile": "प्रोफ़ाइल",
+    "logout": "लॉगआउट",
+    "users": "उपयोगकर्ता"
+  },
+  "auth": {
+    "login": "लॉगिन",
+    "register": "पंजीकरण",
+    "email": "ईमेल",
+    "password": "पासवर्ड",
+    "firstName": "पहला नाम",
+    "lastName": "अंतिम नाम",
+    "phone": "फोन",
+    "address": "पता",
+    "adminLogin": "एडमिन लॉगिन",
+    "forgotPassword": "पासवर्ड भूल गए?",
+    "dontHaveAccount": "खाता नहीं है?",
+    "alreadyHaveAccount": "पहले से खाता है?"
+  },
+  "dashboard": {
+    "welcome": "वापसी पर स्वागत",
+    "totalDocuments": "कुल दस्तावेज़",
+    "storageUsed": "उपयोग किया गया स्टोरेज",
+    "recentUploads": "हाल की अपलोड",
+    "categories": "श्रेणियां"
+  },
+  "documents": {
+    "myDocuments": "मेरे दस्तावेज़",
+    "allDocuments": "सभी दस्तावेज़",
+    "fileName": "फ़ाइल का नाम",
+    "fileSize": "फ़ाइल का आकार",
+    "uploadDate": "अपलोड दिनांक",
+    "category": "श्रेणी",
+    "actions": "क्रियाएं",
+    "view": "देखें",
+    "download": "डाउनलोड",
+    "delete": "हटाएं",
+    "requestDelete": "हटाने का अनुरोध"
+  },
+  "upload": {
+    "uploadDocument": "दस्तावेज़ अपलोड करें",
+    "selectFile": "फ़ाइल चुनें",
+    "dragDrop": "फ़ाइलें यहां खींचें और छोड़ें",
+    "description": "विवरण",
+    "category": "श्रेणी"
+  },
+  "settings": {
+    "general": "सामान्य",
+    "theme": "थीम",
+    "language": "भाषा",
+    "background": "पृष्ठभूमि",
+    "lightMode": "लाइट मोड",
+    "darkMode": "डार्क मोड"
+  },
+  "common": {
+    "save": "सेव करें",
+    "cancel": "रद्द करें",
+    "submit": "जमा करें",
+    "loading": "लोड हो रहा है...",
+    "search": "खोजें",
+    "filter": "फ़िल्टर",
+    "sort": "क्रमबद्ध करें"
+  }
+}
